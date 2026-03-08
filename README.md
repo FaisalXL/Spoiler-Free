@@ -11,11 +11,6 @@ A lightweight Chrome extension that intelligently detects and hides web spoilers
 - **Dynamic Content** — A `MutationObserver` with `requestAnimationFrame` batching catches new nodes from infinite-scroll sites (YouTube, Reddit, X/Twitter, news feeds).
 - **Light & Dark Themes** — Minimalist popup UI with a theme toggle. Preference is persisted.
 
-## Install from Chrome Web Store
-
-1. Visit the [Spoiler Free listing](https://chrome.google.com/webstore) on the Chrome Web Store.
-2. Click **Add to Chrome**.
-3. Pin the extension from the toolbar puzzle-piece icon for quick access.
 
 ## Install from Source (Development)
 
